@@ -6,3 +6,11 @@
   1. Use `>=` instead of `>` when skipping duplicate numbers.
   2. Check `i >= 0` (not `i > 0`) because index 0 is valid.
   3. Modify lists in-place using swaps or slice assignment (`nums[i:] = ...`).
+
+## Day 2 - Arrays & Hashing
+- **group anagrams:** Unhashable dictionary keys: Tried using a mutable list count = [0] * 26 directly as a dictionary key instead of converting it to tuple(count).
+    • defaultdict(list) (or if key not in d:) groups matching items into sublists cleanly, and how .extend() differs from .append() when combining lists.
+
+- **Top K Frequent Elements:** learnt using :"sorted(d, key=d.get, reverse=True)"
+    1. using first approach= tc=nlogn and sc=O(n)
+    2. using bucket sort approach, tc=O(n)
