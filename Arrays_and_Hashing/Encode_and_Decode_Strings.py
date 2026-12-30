@@ -21,16 +21,13 @@ class Solution:
         enc=[]
         for i in strs:
             if i:
-                if(i[-1].isalpha()==True):
-                    flag=0
-                    for a in range(len(i)):
-                        if(i[a].isalpha()==False):
-                            flag=1
-                            break
-                    if flag==0:
-                        enc.append(i[:-1]+str(ord(i[-1])))
-                    else:
-                        enc.append(i[:]+"$")
+                flag=0
+                for a in range(len(i)):
+                    if(i[a].isalpha()==False):
+                        flag=1
+                        break
+                if flag==0:
+                    enc.append(i[:-1]+str(ord(i[-1])))
                 else:
                     enc.append(i[:]+"$")
             else:
