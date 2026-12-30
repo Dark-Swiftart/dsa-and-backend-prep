@@ -17,4 +17,5 @@
 
 ## Day 3 - Arrays & Hashing
 - **Products of Array Except Self:** we can't multiply two lists.
-- **Empty vs Preallocated list :** Use '.append()' when filling in an empty list (left to right); pre-allocate '[1}*len' when assigning by index or filling backward.
+    1. *Empty vs Pre-allocated list :* Use '.append()' when filling in an empty list (left to right); pre-allocate '[1}*len' when assigning by index or filling                  backward.
+- **Encode and Decode Strings :** while using replace method on string, store value in different container if need to refer it in future.
