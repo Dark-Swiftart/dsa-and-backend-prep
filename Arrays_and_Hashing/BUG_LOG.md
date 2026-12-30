@@ -17,5 +17,9 @@
 
 ## Day 3 - Arrays & Hashing
 - **Products of Array Except Self:** we can't multiply two lists.
-    1. *Empty vs Pre-allocated list :* Use '.append()' when filling in an empty list (left to right); pre-allocate '[1}*len' when assigning by index or filling                  backward.
+    1. *Empty vs Pre-allocated list :* Use '.append()' when filling in an empty list (left to right); pre-allocate '[1}*len' when assigning by index or filling             backward.
 - **Encode and Decode Strings :** while using replace method on string, store value in different container if need to refer it in future.
+- **Valid Sudoku :** using 'defaultdict(set)' method to create a dictionary.'defaultdict(default_factory)' method- Using this method, Python won't raise a KeyError            if you try to access or add to a key that doesn't exist yet. defaultdict(set)- Automatically creates a brand-new empty set() the very first time you                access a missing key.
+  NOTE: 1. Both methods are accessed using Python's built-in 'collections' module.
+        2. default_factory- a callable(like a type or a function without paranthesis) that tells Python what kind of empty value to generate whenever a new key is             accessed. If we don't pass anything, Python sets it to None, making it behave like a regular dict.
+        3. defaultdict_name[key].add() - To add values.
