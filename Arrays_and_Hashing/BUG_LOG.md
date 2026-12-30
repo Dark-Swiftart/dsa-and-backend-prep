@@ -14,3 +14,7 @@
 - **Top K Frequent Elements:** learnt using :"sorted(d, key=d.get, reverse=True)"
     1. using first approach= tc=nlogn and sc=O(n)
     2. using bucket sort approach, tc=O(n)
+
+## Day 3 - Arrays & Hashing
+- **Products of Array Except Self:** we can't multiply two lists.
+- **Empty vs Preallocated list :** Use '.append()' when filling in an empty list (left to right); pre-allocate '[1}*len' when assigning by index or filling backward.
