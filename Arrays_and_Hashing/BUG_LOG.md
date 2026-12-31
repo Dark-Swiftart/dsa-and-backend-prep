@@ -23,3 +23,7 @@
   NOTE: 1. Both methods are accessed using Python's built-in 'collections' module.
         2. default_factory- a callable(like a type or a function without paranthesis) that tells Python what kind of empty value to generate whenever a new key is             accessed. If we don't pass anything, Python sets it to None, making it behave like a regular dict.
         3. defaultdict_name[key].add() - To add values.
+## Day 4 - Arrays & Hashing
+- **Longest consecutive sequence :** No need to initialize dictionary with defaultdict(set) method as dic keys are already unique and increasing the value count of
+    each key will become complex. Simply initialize as d={}.
+    1. Remember to do nums=set(nums) as this will help avoid TLE error and overall search complexity will never exceed O(n).
