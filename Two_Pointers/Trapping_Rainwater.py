@@ -1,5 +1,6 @@
 class Solution:
     def trap(self, height: List[int]) -> int:
+        #O(n) TC & SC
         l=len(height)
         if l<=2:
             return 0
@@ -29,4 +30,23 @@ class Solution:
                 ans.insert(j,max(0,min(s[j],p[j])-height[j]))
             sum+=ans[j]
         return sum
+
+'''TC : O(n), SC : O(n)
+l=len(height)
+        if(l<=2):
+            return 0
+        sum=0
+        left, right= 0, l-1
+        lm, rm= 0, 0
+        while(left<right):
+            lm=max(lm,height[left])
+            rm=max(rm,height[right])
+            if(height[left]<height[right]):
+                sum+=max(0,min(lm,rm)-height[left])
+                left+=1
+            else:
+                sum+=max(0,min(lm,rm)-height[right])
+                right-=1
+        return sum
+'''
 
