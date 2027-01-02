@@ -8,3 +8,6 @@
 ## Day 5 - Two Pointers
 - **Two Integer sum II :** Complexity - Time : O(n), Space : O(1)
 - **3 Sum :** Remember to add duplicate skips.
+
+## Day 6 - Two Pointers
+- **Container With Most Water :** Move the shorter pointer (if any), as the height which is taken, is of the shorter one.
